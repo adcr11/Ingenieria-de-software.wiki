@@ -1,4 +1,4 @@
-# _**Ejercicio 2.5**_
+# # _**Ejercicio 2.5**_
 
 ![image](https://github.com/user-attachments/assets/d96550ec-3842-46d5-9474-4b7b512e86a2)
 # _**Ejercicio 2.7**_
