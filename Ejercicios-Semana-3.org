@@ -4,65 +4,65 @@ Encontrar los requisitos funcionales y no funcionales de los enunciados.
 
 ** REQUERIMIENTOS FUNCIONALES 1 (RQ)
 
-/RQ001./ Creación de cuenta de usuario: Permite crear cuenta de usuario.
+/RQ001./ *Creación de cuenta de usuario:* Permite crear cuenta de usuario.
 
-/RQ002./ Insertar Tarjeta de Crédito: Debe incluir la marca, número de tarjeta, fecha de vencimiento y código de verificación.
+/RQ002./ *Insertar Tarjeta de Crédito:* Debe incluir la marca, número de tarjeta, fecha de vencimiento y código de verificación.
 
-/RQ003./ Almacenamiento de Información de Tarjeta de Crédito: Guardar la información necesaria de la tarjeta de crédito.
+/RQ003./ *Almacenamiento de Información de Tarjeta de Crédito:* Guardar la información necesaria de la tarjeta de crédito.
 
-/RQ004. /Proceso de compra de aplicación : Cuando el cliente desee comprar una aplicación, la plataforma debe utilizar la información de la tarjeta de crédito previamente almacenada para completar la transacción sin requerir reingreso de datos.
+/RQ004./ *Proceso de compra de aplicación:* Cuando el cliente desee comprar una aplicación, la plataforma debe utilizar la información de la tarjeta de crédito previamente almacenada para completar la transacción sin requerir reingreso de datos.
 
-/RQ005. /Facilitación de Compras Futuras:* Permitir que, una vez que la información de la tarjeta esté registrada, los clientes no necesiten ingresar de nuevo esa información 
+/RQ005./ *Facilitación de Compras Futuras:* Permitir que, una vez que la información de la tarjeta esté registrada, los clientes no necesiten ingresar de nuevo esa información 
 
 ** REQUISITOS NO FUNCIONALES 1 (RQNF)
-RQNF001. Seguridad : La información de la tarjeta de crédito debe ser almacenada y procesada de manera segura para protegerla contra accesos no autorizados y fraudes.
+/RQNF001./ *Seguridad:* La información de la tarjeta de crédito debe ser almacenada y procesada de manera segura para protegerla contra accesos no autorizados y fraudes.
 
-RQNF002. Disponibilidad: La plataforma debe estar disponible para los usuarios en cualquier momento.
+/RQNF002./ *Disponibilidad:* La plataforma debe estar disponible para los usuarios en cualquier momento.
 
-/RQNF003./ Usabilidad: La plataforma debe ser fácil de usar, permitiendo a los usuarios asociar sus tarjetas y realizar compras de manera sencilla.
+/RQNF003./ *Usabilidad:* La plataforma debe ser fácil de usar, permitiendo a los usuarios asociar sus tarjetas y realizar compras de manera sencilla.
 
-/RQNF004./ Eficiencia: El proceso de asociación de tarjetas y la compra de aplicaciones debe ser rápido y sin interrupciones.
+/RQNF004./ *Eficiencia:* El proceso de asociación de tarjetas y la compra de aplicaciones debe ser rápido y sin interrupciones.
 
-/RQNF005./ Confidencialidad: La información personal y financiera de los usuarios debe mantenerse confidencial y no ser accesible a terceros no autorizados.
+/RQNF005./ *Confidencialidad:* La información personal y financiera de los usuarios debe mantenerse confidencial y no ser accesible a terceros no autorizados.
 
 
 ** REQUERIMIENTOS FUNCIONALES 2 (RQ)
 
-/RQ001. /Configuración de cuenta para múltiples dispositivos: El cliente podrá configurar su cuenta en uno o más dispositivos.
+/RQ001./ *Configuración de cuenta para múltiples dispositivos:* El cliente podrá configurar su cuenta en uno o más dispositivos.
 
-/RQ002. /Compra de aplicaciones: Desde cualquier dispositivo configurado, el cliente puede comprar aplicaciones.
+/RQ002./ *Compra de aplicaciones:* Desde cualquier dispositivo configurado, el cliente puede comprar aplicaciones.
 
-/RQ003./ Consulta y modificación de información personal: El cliente puede consultar y modificar su información personal desde los dispositivos configurados.
+/RQ003./ *Consulta y modificación de información personal:* El cliente puede consultar y modificar su información personal desde los dispositivos configurados.
 
-/RQ004. /Consulta y modificación de información de tarjeta de crédito: El cliente puede consultar y modificar la información de su tarjeta de crédito desde los dispositivos configurados.
+/RQ004./ *Consulta y modificación de información de tarjeta de crédito:* El cliente puede consultar y modificar la información de su tarjeta de crédito desde los dispositivos configurados.
 
-/RQ005. /Acumulación de puntos: El cliente acumula puntos por las compras realizadas con la tarjeta de crédito.
+/RQ005./ *Acumulación de puntos:* El cliente acumula puntos por las compras realizadas con la tarjeta de crédito.
 
-/RQ006. /Canje de puntos por premios físicos: El cliente puede canjear los puntos acumulados por premios físicos.
+/RQ006./ *Canje de puntos por premios físicos:* El cliente puede canjear los puntos acumulados por premios físicos.
 
-/RQ007. /Validación de canje: El canje de productos debe ser validado telefónicamente por un ejecutivo.
+/RQ007./ *Validación de canje:* El canje de productos debe ser validado telefónicamente por un ejecutivo.
 
-/RQ008./ Emisión de certificado canjeable: El Ejecutivo de Canjes emitirá un certificado canjeable en tiendas para los premios físicos seleccionados por el cliente.
+/RQ008./ *Emisión de certificado canjeable:* El Ejecutivo de Canjes emitirá un certificado canjeable en tiendas para los premios físicos seleccionados por el cliente.
 
 ** REQUERIMIENTOS NO FUNCIONALES 2 (RQNF)
-RQNF001. Seguridad: Asegurar que la información personal y de tarjetas de crédito esté protegida durante la consulta, modificación y almacenamiento.
+/RQNF001./ *Seguridad:* Asegurar que la información personal y de tarjetas de crédito esté protegida durante la consulta, modificación y almacenamiento.
 
-/RQNF002./ Disponibilidad Multidispositivo: Garantizar que la cuenta se pueda configurar y utilizar en múltiples dispositivos sin problemas de compatibilidad.
+/RQNF002./ *Disponibilidad Multidispositivo:* Garantizar que la cuenta se pueda configurar y utilizar en múltiples dispositivos sin problemas de compatibilidad.
 
-/RQNF003. /Usabilidad: Garantizar que los usuarios puedan utilizar de una manera fácil.
+/RQNF003./ *Usabilidad:* Garantizar que los usuarios puedan utilizar de una manera fácil.
 
-/RQNF004./ Eficiencia en el Proceso de Canje: El proceso de acumulación y canje de puntos debe ser bueno, con tiempos de respuesta rápidos durante la validación y emisión de certificados.
+/RQNF004./ *Eficiencia en el Proceso de Canje:* El proceso de acumulación y canje de puntos debe ser bueno, con tiempos de respuesta rápidos durante la validación y emisión de certificados.
 
-RQNF005. Confidencialidad: La información relacionada con la acumulación de puntos y canjes debe mantenerse confidencial y solo accesible para el cliente.
+/RQNF005./ *Confidencialidad:* La información relacionada con la acumulación de puntos y canjes debe mantenerse confidencial y solo accesible para el cliente.
 
-RQNF006. Interoperabilidad: La plataforma debe integrarse de manera eficiente con las tiendas para permitir el uso de los certificados canjeables.
+/RQNF006./ *Interoperabilidad:* La plataforma debe integrarse de manera eficiente con las tiendas para permitir el uso de los certificados canjeables.
 
-RQNF007. Escalabilidad: El sistema debe poder manejar un aumento en la cantidad de usuarios y transacciones, especialmente en eventos promocionales.
+/RQNF007./ *Escalabilidad:* El sistema debe poder manejar un aumento en la cantidad de usuarios y transacciones, especialmente en eventos promocionales.
 
-RQNF008. Tiempos de Respuesta: Los tiempos de respuesta para las operaciones críticas, como la compra de aplicaciones y la validación de canjes, deben ser lo más cortos posible para mejorar la experiencia del usuario.
+/RQNF008./ *Tiempos de Respuesta:* Los tiempos de respuesta para las operaciones críticas, como la compra de aplicaciones y la validación de canjes, deben ser lo más cortos posible para mejorar la experiencia del usuario.
 
-RQNF009. Soporte Técnico: Disponibilidad de soporte técnico para asistir a los usuarios en la configuración de sus cuentas y en el proceso de canje de puntos.
+/RQNF009./ *Soporte Técnico:* Disponibilidad de soporte técnico para asistir a los usuarios en la configuración de sus cuentas y en el proceso de canje de puntos.
 
-RQNF010. Mantenimiento de la Plataforma: El sistema debe permitir el mantenimiento y actualizaciones sin afectar la disponibilidad del servicio.
+/RQNF010./ *Mantenimiento de la Plataforma:* El sistema debe permitir el mantenimiento y actualizaciones sin afectar la disponibilidad del servicio.
 
 
